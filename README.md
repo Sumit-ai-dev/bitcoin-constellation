@@ -1,6 +1,6 @@
 # Bitcoin Constellation 🌌
 
-**A Python-based HD Wallet Explorer built for Summer of Bitcoin 2025.**
+**A Python-based HD Wallet Explorer.**
 
 Created by **Sumit Das**.
 

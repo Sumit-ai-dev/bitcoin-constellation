@@ -46,7 +46,7 @@ st.markdown("""
 
 # Title and Intro
 st.title("🌌 Bitcoin Constellation")
-st.caption("verifiers-eye-view of the blockchain • **Summer of Bitcoin Edition**")
+st.caption("verifiers-eye-view of the blockchain • **Developer Edition**")
 st.markdown("### HD Wallet Explorer & Visualizer")
 st.markdown("""
 This tool visualizes how **Hierarchical Deterministic (HD) Wallets** work under the hood, 
@@ -194,7 +194,7 @@ st.dataframe(
 st.markdown("---")
 st.markdown("""
 <div style="text-align: center; color: #888;">
-    <p>Built with 🧡 by <b>Sumit Das</b> for <b>Summer of Bitcoin 2025</b></p>
+    <p>Built with 🧡 by <b>Sumit Das</b></p>
     <p><i>"Vires in Numeris"</i></p>
 </div>
 """, unsafe_allow_html=True)
